@@ -6,6 +6,7 @@ Base URL: https://www.pithonix.ai/
 Contact: info@pithonix.ai
 Location: Hyderabad, Telangana, India
 Recognition: DPIIT-recognised startup (Startup India)
+Incorporated: 18 March 2026 under the Companies Act, 2013 (CIN U62090TS2026PTC213220)
 
 ## About Pithonix AI
 
@@ -29,6 +30,7 @@ Recognition: DPIIT-recognised startup (Startup India)
 For multinational companies planning, setting up or scaling a Global Capability Centre in India, plus investors, expat leaders and service providers in the GCC ecosystem.
 
 - [GCC Playbook home](https://gcc-playbook.pithonix.ai/): Start the simulator, explore India GCC research, compare cities and incentives, or discuss setup and implementation support with Pithonix.
+- [GCC Playbook llms.txt](https://gcc-playbook.pithonix.ai/llms.txt): A detailed AI-readable guide to the GCC Playbook, with city cost benchmarks, state incentive guides and common GCC setup questions answered.
 - [GCC setup simulator](https://gcc-playbook.pithonix.ai/gcc-setup-simulator): A guided four-step form. Inputs include industry, headquarters country, parent company revenue, GCC maturity, the functions to run (technology, finance, HR, R&D and others), Year 1 headcount, launch timeline and top priority. The output is a planning blueprint covering a city recommendation, a five-year cost projection, a government incentive map, a risk map and a 90-day launch plan. Email verification is needed to generate the blueprint.
 - [Sample GCC report](https://gcc-playbook.pithonix.ai/sample-gcc-report.html): A preview of what a full GCC blueprint report looks like.
 - [Future of GCCs](https://gcc-playbook.pithonix.ai/future-gcc): Pithonix's view on where India's GCC landscape is heading.

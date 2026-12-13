@@ -22,6 +22,33 @@ Disallow: /admin/
 Disallow: /.env
 Disallow: /node_modules/
 
+# AI assistants and AI search crawlers are welcome
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+
+User-agent: Google-Extended
+Allow: /
+
+# Plain-language company summary for AI assistants: https://www.pithonix.ai/llms.txt
+# Product sites: https://gcc-playbook.pithonix.ai/ and https://crazyenough.pithonix.ai/
+
 # Sitemap location
 Sitemap: https://www.pithonix.ai/sitemap.xml
 

@@ -3,7 +3,7 @@
     <!-- Homepage -->
     <url>
         <loc>https://www.pithonix.ai/</loc>
-        <lastmod>2026-09-25</lastmod>
+        <lastmod>2026-12-13</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -11,7 +11,7 @@
     <!-- Blog - Main -->
     <url>
         <loc>https://www.pithonix.ai/blog/</loc>
-        <lastmod>2026-09-25</lastmod>
+        <lastmod>2026-12-13</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -25,7 +25,7 @@
     </url>
     <url>
         <loc>https://www.pithonix.ai/blog/what-is-enterprise-nervous-system.html</loc>
-        <lastmod>2026-04-07</lastmod>
+        <lastmod>2026-12-13</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -53,6 +53,11 @@
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
-  <url><loc>https://www.pithonix.ai/blog/gcc-leaders-summit-hyderabad-2026.html</loc><lastmod>2026-09-25</lastmod></url>
+    <url>
+        <loc>https://www.pithonix.ai/blog/gcc-leaders-summit-hyderabad-2026.html</loc>
+        <lastmod>2026-09-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
 </urlset>
 
