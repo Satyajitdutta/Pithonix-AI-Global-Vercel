@@ -55,6 +55,7 @@ OrderMitra is the first Results as a Service product from Pithonix AI. It is for
 - Pricing: founding pilot, first month free; a proposed fee of ₹500 per year after the pilot proves value. No payment is collected on the sign-up form.
 - [List my shop](https://ordermitra.pithonix.ai/apply): Sign-up form for sellers.
 - [Browse shops](https://ordermitra.pithonix.ai/directory): Approved local shops, filterable by area.
+- [How to sell on WhatsApp without paying delivery-app commission](https://www.pithonix.ai/blog/sell-on-whatsapp-without-delivery-app-commission.html): Plain-language help article and FAQ for sellers.
 - Status: Hyderabad founding pilot. Some listings are sample or demo shops during the pilot.
 
 ## GCC Intelligence Playbook
