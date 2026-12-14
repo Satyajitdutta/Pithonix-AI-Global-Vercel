@@ -1,7 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { COMPANY_INFO, JEET_AGENTS } from '../../constants';
 import PithonixLogo from '../../components/PithonixLogo';
-import DynamicTagline from '../../components/DynamicTagline';
 import '../styles/spa.css';
 
 const BriefingSPA: React.FC = () => {
@@ -164,6 +163,7 @@ const BriefingSPA: React.FC = () => {
                     PITHONIX <span>AI</span>
                 </div>
                 <ul className="spa-nav-links">
+                    <li><a href="#raas">OrderMitra</a></li>
                     <li><a href="#problem">Problem</a></li>
                     <li><a href="#products">Products</a></li>
                     <li><a href="#gcc">GCC</a></li>
@@ -187,20 +187,62 @@ const BriefingSPA: React.FC = () => {
                 </section>
             ) : (
                 <section className="spa-hero spa-fade-transition">
-                    <div className="spa-hero-pre">Architectural Briefing // Ver 1.5</div>
-                    <h1 className="spa-fi vis">Problems do not appear suddenly.<br />They grow quietly.<br /><span className="spa-ac">We make them visible.</span></h1>
-                    <h2 className="spa-fi vis" style={{ fontSize: '1.8rem', color: 'var(--white)', marginTop: '1.5rem', marginBottom: '1rem', fontWeight: 600 }}>Empowering Enterprises with <span className="spa-lc">Semantic Intelligence</span></h2>
-                    <p className="spa-hero-desc spa-fi vis" style={{ marginTop: '0' }}>Moving from surveillance to signals with the JEET Framework.</p>
-                    
-                    <div className="mb-12 spa-fi vis">
-                        <DynamicTagline className="text-xl" />
+                    <div className="spa-hero-pre">Pithonix AI // Hyderabad, India</div>
+                    <h1 className="spa-fi vis" style={{ fontSize: 'clamp(1.9rem, 4.2vw, 3.3rem)', lineHeight: 1.15 }}>From Information to Intelligence.<br /><span className="spa-ac">From Intelligence to Results.</span></h1>
+                    <p className="spa-hero-desc spa-fi vis" style={{ marginTop: '.8rem', marginBottom: 0 }}>Practical AI for founders, small businesses and enterprise teams. We make problems visible, then we fix them and measure what improves.</p>
+
+                    <div className="spa-fi vis" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(300px, 100%), 1fr))', gap: '1.2rem', marginTop: '2rem', width: '100%', maxWidth: '1100px', textAlign: 'left' }}>
+                        <div className="spa-gl" style={{ padding: '2rem', borderLeft: '3px solid var(--cyan)', display: 'flex', flexDirection: 'column', gap: '.9rem' }}>
+                            <div style={{ fontSize: '.72rem', color: 'var(--teal)', textTransform: 'uppercase', letterSpacing: '2px' }}>Information to Intelligence</div>
+                            <h2 style={{ fontSize: '1.5rem', color: 'var(--white)', margin: 0, fontWeight: 700 }}>Know what your data means, before it becomes a problem.</h2>
+                            <p style={{ fontSize: '.95rem', color: 'var(--silver-d)', lineHeight: 1.6, margin: 0 }}>JEET HR ERP and HRMS connect HR, operations, finance and compliance. JEET surfaces the evidence and the options. Your people approve every important decision.</p>
+                            <a href="#framework" style={{ marginTop: 'auto', fontSize: '.85rem', color: 'var(--cyan)', textDecoration: 'none', fontWeight: 600 }}>See how JEET works →</a>
+                        </div>
+                        <div className="spa-gl" style={{ padding: '2rem', borderLeft: '3px solid #25d366', display: 'flex', flexDirection: 'column', gap: '.9rem' }}>
+                            <div style={{ fontSize: '.72rem', color: '#25d366', textTransform: 'uppercase', letterSpacing: '2px' }}>Results as a Service</div>
+                            <h2 style={{ fontSize: '1.5rem', color: 'var(--white)', margin: 0, fontWeight: 700 }}>One broken workflow. Fixed, and measured.</h2>
+                            <p style={{ fontSize: '.95rem', color: 'var(--silver-d)', lineHeight: 1.6, margin: 0 }}>Now in pilot in Hyderabad: <strong style={{ color: 'var(--white)' }}>OrderMitra</strong>. Local shops and home kitchens take orders straight on their own WhatsApp. No delivery-app commission, no new app for customers.</p>
+                            <div style={{ marginTop: 'auto', display: 'flex', gap: '1.2rem', flexWrap: 'wrap' }}>
+                                <a href="#raas" style={{ fontSize: '.85rem', color: '#25d366', textDecoration: 'none', fontWeight: 600 }}>How OrderMitra works →</a>
+                                <a href="https://ordermitra.pithonix.ai/apply" target="_blank" rel="noreferrer" style={{ fontSize: '.85rem', color: 'var(--white)', textDecoration: 'none', fontWeight: 600 }}>List my shop →</a>
+                            </div>
+                        </div>
                     </div>
 
                     <div className="spa-hero-target spa-fi vis">
-                        <span>CTO</span><span>CHRO</span><span>CIO</span>
+                        <span style={{ whiteSpace: 'nowrap' }}>Founders</span><span style={{ whiteSpace: 'nowrap' }}>Small Business</span><span style={{ whiteSpace: 'nowrap' }}>Enterprise</span>
                     </div>
                 </section>
             )}
+
+            {/* RESULTS AS A SERVICE: ORDERMITRA */}
+            <section id="raas" style={{ background: 'linear-gradient(135deg, rgba(37,211,102,0.06) 0%, rgba(0,0,0,0) 60%)' }}>
+                <div className="spa-fi">
+                    <span className="spa-sl">Results as a Service</span>
+                    <h2 className="spa-st">Sell on <span className="spa-ac">WhatsApp</span>, not through delivery apps</h2>
+                    <p className="spa-ss">OrderMitra is our first Results as a Service product. Home bakers, cloud kitchens and local shops keep their customers, their prices and their margin, because every order lands in their own WhatsApp.</p>
+                </div>
+                <div className="spa-fi" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(260px, 100%), 1fr))', gap: '1.5rem', marginTop: '2rem' }}>
+                    <div className="spa-gl" style={{ padding: '1.8rem', borderLeft: '3px solid #25d366' }}>
+                        <h4 style={{ color: 'var(--white)', marginBottom: '.8rem' }}>1. List your shop once</h4>
+                        <p style={{ fontSize: '.9rem', color: 'var(--silver-d)', lineHeight: 1.6, margin: 0 }}>Add your menu or offers, the areas you serve, and pickup or delivery terms. Pithonix reviews and verifies every shop.</p>
+                    </div>
+                    <div className="spa-gl" style={{ padding: '1.8rem', borderLeft: '3px solid #25d366' }}>
+                        <h4 style={{ color: 'var(--white)', marginBottom: '.8rem' }}>2. Share in your neighbourhood</h4>
+                        <p style={{ fontSize: '.9rem', color: 'var(--silver-d)', lineHeight: 1.6, margin: 0 }}>Post clean shop or single-offer cards in apartment and community WhatsApp groups. Switch offers on or off anytime.</p>
+                    </div>
+                    <div className="spa-gl" style={{ padding: '1.8rem', borderLeft: '3px solid #25d366' }}>
+                        <h4 style={{ color: 'var(--white)', marginBottom: '.8rem' }}>3. Orders arrive on your WhatsApp</h4>
+                        <p style={{ fontSize: '.9rem', color: 'var(--silver-d)', lineHeight: 1.6, margin: 0 }}>Customers tap Order on WhatsApp and the item is filled in for them. No app download, no login, no middleman between you and your customer.</p>
+                    </div>
+                </div>
+                <div className="spa-fi" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '2rem', alignItems: 'center' }}>
+                    <a href="https://ordermitra.pithonix.ai/apply" target="_blank" rel="noreferrer" style={{ padding: '.9rem 1.6rem', borderRadius: '999px', background: '#25d366', color: '#0A1C14', fontWeight: 700, textDecoration: 'none', fontSize: '.9rem' }}>List my shop</a>
+                    <a href="https://ordermitra.pithonix.ai/directory" target="_blank" rel="noreferrer" style={{ padding: '.9rem 1.6rem', borderRadius: '999px', border: '1px solid #25d366', color: '#25d366', fontWeight: 700, textDecoration: 'none', fontSize: '.9rem' }}>Browse shops</a>
+                    <span style={{ fontSize: '.8rem', color: 'var(--silver-d)' }}>Hyderabad founding pilot: first month free.</span>
+                </div>
+                <p className="spa-fi" style={{ fontSize: '.85rem', color: 'var(--silver-d)', marginTop: '1.5rem' }}>Have a different workflow that keeps breaking, like clinic booking replies or shift handovers? <a href="mailto:info@pithonix.ai" style={{ color: 'var(--cyan)' }}>Tell us where it breaks</a> and we will agree what success looks like before we start.</p>
+            </section>
 
             {/* PROBLEM SECTION */}
             <section id="problem">
@@ -297,7 +339,7 @@ const BriefingSPA: React.FC = () => {
                 <div className="spa-fi">
                     <span className="spa-sl">Platform Overview</span>
                     <h2 className="spa-st">Products Built for <span className="spa-ac">Enterprise India</span></h2>
-                    <p className="spa-ss">Five focused products. Each solves a specific problem. All powered by the same JEET reasoning core.</p>
+                    <p className="spa-ss">Focused products and services. Each solves a specific problem, for founders, small businesses and enterprise teams.</p>
                 </div>
                 <div className="spa-fi" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem', marginTop: '2rem' }}>
                     {/* JEET Enterprise Platform */}
@@ -339,6 +381,32 @@ const BriefingSPA: React.FC = () => {
                         <a href="https://gcc-playbook.pithonix.ai" target="_blank" rel="noreferrer" style={{ fontSize: '.8rem', color: '#a78bfa', textDecoration: 'none' }}>Launch simulator →</a>
                     </div>
 
+                    {/* Crazy Enough */}
+                    <div className="spa-gl" style={{ padding: '2rem', borderLeft: '3px solid var(--orange)', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                        <div style={{ fontSize: '.7rem', color: 'var(--orange)', textTransform: 'uppercase', letterSpacing: '2px' }}>Idea Validation</div>
+                        <h3 style={{ fontSize: '1.2rem', color: 'var(--white)', margin: 0 }}>Crazy Enough</h3>
+                        <p style={{ fontSize: '.9rem', color: 'var(--silver-d)', lineHeight: 1.6, margin: 0 }}>Test whether a business idea has real customer demand before you build it. Start with a free Idea X-Ray readiness score. Ideas move forward only on real evidence, not likes.</p>
+                        <div style={{ marginTop: 'auto', display: 'flex', gap: '.5rem', flexWrap: 'wrap' }}>
+                            {['Founders', 'Small Business', 'Idea Test'].map(tag => (
+                                <span key={tag} style={{ fontSize: '.65rem', padding: '3px 10px', border: '1px solid var(--gb)', borderRadius: '20px', color: 'var(--silver-d)', textTransform: 'uppercase', letterSpacing: '1px' }}>{tag}</span>
+                            ))}
+                        </div>
+                        <a href="https://crazyenough.pithonix.ai" target="_blank" rel="noreferrer" style={{ fontSize: '.8rem', color: 'var(--orange)', textDecoration: 'none' }}>Try the free Idea X-Ray →</a>
+                    </div>
+
+                    {/* Results as a Service */}
+                    <div className="spa-gl" style={{ padding: '2rem', borderLeft: '3px solid #25d366', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                        <div style={{ fontSize: '.7rem', color: '#25d366', textTransform: 'uppercase', letterSpacing: '2px' }}>Implementation Service</div>
+                        <h3 style={{ fontSize: '1.2rem', color: 'var(--white)', margin: 0 }}>Results as a Service (RaaS)</h3>
+                        <p style={{ fontSize: '.9rem', color: 'var(--silver-d)', lineHeight: 1.6, margin: 0 }}>One broken workflow, fixed and measured. First product: OrderMitra, WhatsApp ordering for local shops with no delivery-app commission. Also for clinics and operations teams.</p>
+                        <div style={{ marginTop: 'auto', display: 'flex', gap: '.5rem', flexWrap: 'wrap' }}>
+                            {['OrderMitra', 'WhatsApp Orders', 'Clinic Bookings'].map(tag => (
+                                <span key={tag} style={{ fontSize: '.65rem', padding: '3px 10px', border: '1px solid var(--gb)', borderRadius: '20px', color: 'var(--silver-d)', textTransform: 'uppercase', letterSpacing: '1px' }}>{tag}</span>
+                            ))}
+                        </div>
+                        <a href="#raas" style={{ fontSize: '.8rem', color: '#25d366', textDecoration: 'none' }}>See OrderMitra →</a>
+                    </div>
+
                     {/* Artha IQ */}
                     <div className="spa-gl" style={{ padding: '2rem', borderLeft: '3px solid #f59e0b', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
                         <div style={{ fontSize: '.7rem', color: '#f59e0b', textTransform: 'uppercase', letterSpacing: '2px' }}>Consumer Platform</div>
@@ -372,7 +440,7 @@ const BriefingSPA: React.FC = () => {
                 <div className="spa-fi">
                     <span className="spa-sl" style={{ color: '#a78bfa' }}>Global Capability Centres</span>
                     <h2 className="spa-st">Set Up Your GCC in India. <span style={{ color: '#a78bfa' }}>In Weeks, Not Years.</span></h2>
-                    <p className="spa-ss">350+ GCCs are already operating in India. The ones that struggle spend 12–18 months figuring out what the first 90 days should look like. Pithonix gives you a custom playbook on day one.</p>
+                    <p className="spa-ss">2,500+ GCCs are already operating in India. The ones that struggle spend 12–18 months figuring out what the first 90 days should look like. Pithonix gives you a custom playbook on day one.</p>
                 </div>
 
                 <div className="spa-fi spa-cg" style={{ gridTemplateColumns: '1fr 1fr', gap: '2rem' }}>
