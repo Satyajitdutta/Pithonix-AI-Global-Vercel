@@ -1,0 +1,29 @@
+# Crazy Enough by Pithonix AI
+User-agent: *
+Allow: /
+Disallow: /admin
+
+# AI assistants and AI search crawlers are welcome
+User-agent: GPTBot
+Allow: /
+Disallow: /admin
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /admin
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin
+
+# Plain-language summary for AI assistants: https://crazyenough.pithonix.ai/llms.txt
+
+Sitemap: https://crazyenough.pithonix.ai/sitemap.xml

@@ -21,6 +21,7 @@ Disallow: /api/
 Disallow: /admin/
 Disallow: /.env
 Disallow: /node_modules/
+Disallow: /seo/
 
 # AI assistants and AI search crawlers are welcome
 User-agent: GPTBot
