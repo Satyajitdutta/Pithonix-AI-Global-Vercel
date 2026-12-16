@@ -6,6 +6,8 @@ Website: https://crazyenough.pithonix.ai/
 Company: Pithonix AI India Private Limited, Hyderabad, Telangana, India (DPIIT-recognised startup)
 Company-wide guide: https://www.pithonix.ai/llms.txt
 Contact: https://crazyenough.pithonix.ai/contact or info@pithonix.ai
+Languages: English, Hindi and Bengali
+Last updated: 2026-12-16
 
 ## What Crazy Enough does
 
@@ -17,21 +19,25 @@ Contact: https://crazyenough.pithonix.ai/contact or info@pithonix.ai
 
 ## Tools inside Crazy Enough
 
-- Idea X-Ray: a free readiness score out of 100. A quick first check on how ready an idea is and what to fix.
-- AI research report: a written report for a non-technical creator covering market facts, local demographics, a SWOT with fixes, cost estimates in rupees, licences needed, similar businesses, and the next moves.
-- Launch simulator: a test of how the idea might play out at launch.
+- Idea X-Ray: a free readiness score out of 100 on the CRAZY framework. A quick first check on how ready an idea is.
+- AI research notes: free web research on the idea, with sources, covering what to fix, what to find out and what to do this week for each part of the scorecard. Takes about a minute.
+- AI research report: a written report covering real competitors with sources, demand, location and demographics where relevant, a SWOT with fixes, cost to build or open, unit economics, licences, risks and a low-cost test plan. Usually ready within minutes, on screen and by email.
+- Launch simulator: runs the idea through a simulated market, with a three-member board review and vote, a competitor scan, 100 simulated buyers who decide whether to buy and what they would pay, a price range, a profit and break-even check, offer, marketing, brand and operations plans, a launch plan and a verdict from the numbers. Usually 5 to 10 minutes. The buyers are simulated, not real customers.
 - Idea wall: founders can choose to share an idea publicly for 30 days to collect feedback.
 - My ideas: a tracker for each idea's progress.
-- Research session: a one-hour session with the Pithonix team, after approval.
+- Research session: a one-hour online video session with the Pithonix team, after the team approves the idea.
+- Further help: consulting, demand validation, building a first version, hardware partners, funding readiness and IP guidance, with a written quote in rupees before any payment.
 
 ## Pricing
 
 One-time fees per idea, in Indian rupees, taxes included, no subscription. Check the pricing page for current rates.
 
 - Idea X-Ray: Free
+- AI research notes: Free
 - AI research report: ₹99
 - Launch simulator: ₹500
 - Research session (one hour, after approval): ₹3,999
+- Payments are taken in rupees through Cashfree Payments.
 - [Pricing page](https://crazyenough.pithonix.ai/pricing)
 
 ## Who it is for

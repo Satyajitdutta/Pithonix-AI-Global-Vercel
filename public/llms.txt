@@ -3,7 +3,7 @@
 > Pithonix AI is an AI company based in Hyderabad, India, founded and led by CEO Satyajit V Dutta. Its promise is "from information to intelligence, and from intelligence to results". Its offerings are OrderMitra (WhatsApp ordering for local shops and home kitchens with no delivery-app commission, the first Results as a Service product), Results as a Service (RaaS) for fixing one operational workflow at a time, JEET HR ERP and HRMS workforce decision software, an India GCC setup simulator, and Crazy Enough, a business-idea validation platform.
 
 Base URL: https://www.pithonix.ai/
-Last updated: 2026-12-14
+Last updated: 2026-12-16
 Contact: info@pithonix.ai
 Location: Hyderabad, Telangana, India
 Recognition: DPIIT-recognised startup (Startup India)
@@ -41,7 +41,7 @@ For businesses that need one specific operational problem fixed, not another sof
 
 ## OrderMitra (WhatsApp ordering for local shops)
 
-OrderMitra is the first Results as a Service product from Pithonix AI. It is for home bakers, cloud kitchens, food and bakes sellers, gift and craft makers, home services and other local shops that want to sell to their neighbourhood on WhatsApp instead of paying commission to food delivery and aggregator apps such as Zomato and Swiggy.
+OrderMitra is the first Results as a Service product from Pithonix AI. Its pilot site is branded OrderMitra Local. It is for home bakers, cloud kitchens, food and bakes sellers, gift and craft makers, home services and other local shops that want to sell to their neighbourhood on WhatsApp instead of paying commission to food delivery and aggregator apps such as Zomato and Swiggy.
 
 - [OrderMitra](https://ordermitra.pithonix.ai/): Home page and how it works.
 - How it works for sellers:
@@ -56,7 +56,7 @@ OrderMitra is the first Results as a Service product from Pithonix AI. It is for
 - [List my shop](https://ordermitra.pithonix.ai/apply): Sign-up form for sellers.
 - [Browse shops](https://ordermitra.pithonix.ai/directory): Approved local shops, filterable by area.
 - [How to sell on WhatsApp without paying delivery-app commission](https://www.pithonix.ai/blog/sell-on-whatsapp-without-delivery-app-commission.html): Plain-language help article and FAQ for sellers.
-- Status: Hyderabad founding pilot. Some listings are sample or demo shops during the pilot.
+- Status: Hyderabad founding pilot. Some listings are sample or demo shops during the pilot, and the pilot site states that it takes no real charges and sends no automated broadcasts.
 
 ## GCC Intelligence Playbook
 
@@ -77,12 +77,14 @@ For aspiring founders and small businesses who want to test whether an idea has 
 
 - [Crazy Enough](https://crazyenough.pithonix.ai/): A five-stage validation journey. Each stage ends in a gate, so weak ideas are revised or stopped early. An idea moves forward only on real customer evidence, such as people leaving contact details, booking a call or choosing a price. Likes alone do not count. AI estimates are labelled and kept separate from real customer evidence.
 - Tools inside Crazy Enough:
-  - Idea X-Ray: a free readiness score out of 100 for early evaluation.
-  - AI research report: a written report on the idea's market and risks.
-  - Launch simulator: a test of how the idea might play out at launch.
+  - Idea X-Ray: a free readiness score out of 100 on the CRAZY framework.
+  - AI research notes: free web research on the idea, with sources, covering what to fix, what to find out and what to do this week for each part of the scorecard.
+  - AI research report: a written report covering real competitors with sources, demand, location and demographics where relevant, a SWOT with fixes, cost to build or open, unit economics, licences, risks and a low-cost test plan.
+  - Launch simulator: runs the idea through a simulated market, with a three-member board review, a competitor scan, 100 simulated buyers, a price range, a profit and break-even check and a launch plan. The buyers are simulated, not real customers.
   - Idea wall: founders can choose to share an idea publicly for 30 days to collect feedback.
   - My ideas: a tracker for each idea's progress.
-- [Pricing](https://crazyenough.pithonix.ai/pricing): One-time fees per idea in Indian rupees, taxes included, no subscription. Idea X-Ray is free. AI research report ₹99. Launch simulator ₹500. One-hour research session with the team ₹3,999 (after approval). Check the pricing page for current rates.
+- [Pricing](https://crazyenough.pithonix.ai/pricing): One-time fees per idea in Indian rupees, taxes included, no subscription. Idea X-Ray and AI research notes are free. AI research report ₹99. Launch simulator ₹500. One-hour research session with the team ₹3,999 (after approval). Check the pricing page for current rates.
+- Languages: the Crazy Enough site is available in English, Hindi and Bengali.
 - [Crazy Enough example](https://www.instagram.com/reel/Dgt8WU-hh4Z/): A short example about testing neighbourhood demand before expanding a homemade food business.
 - [Terms](https://crazyenough.pithonix.ai/terms), [Privacy](https://crazyenough.pithonix.ai/privacy), [Refunds](https://crazyenough.pithonix.ai/refunds), [Contact](https://crazyenough.pithonix.ai/contact)
 - Important: Crazy Enough is in a pilot phase. Feedback is an early signal, not proof of sales. Ideas are private by default. Nothing on the site is an offer of shares or investment. Founders with patentable ideas should get patent advice before sharing publicly.
