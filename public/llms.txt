@@ -1,9 +1,9 @@
 # Pithonix AI India Private Limited
 
-> Pithonix AI is an AI company based in Hyderabad, India, founded and led by CEO Satyajit V Dutta. Its promise is "from information to intelligence, and from intelligence to results". Its offerings are OrderMitra (WhatsApp ordering for local shops, restaurants and home kitchens with no aggregator commission, the first Results as a Service product), Results as a Service (RaaS) for fixing one operational workflow at a time, JEET HR ERP and HRMS workforce decision software, an India GCC setup simulator, Crazy Enough, a business-idea validation platform, and Pithonix Discovery, a free calculator for what employee exits cost a company.
+> Pithonix AI is an AI company based in Hyderabad, India, founded and led by CEO Satyajit V Dutta. Its promise is "from information to intelligence, and from intelligence to results". Its offerings are OrderMitra (WhatsApp ordering for local shops, restaurants and home kitchens with a 5% platform fee instead of delivery-app commission, the first Results as a Service product), Results as a Service (RaaS) for fixing one operational workflow at a time, JEET HR ERP and HRMS workforce decision software, an India GCC setup simulator, Crazy Enough, a business-idea validation platform, and Pithonix Discovery, a free calculator for what employee exits cost a company.
 
 Base URL: https://www.pithonix.ai/
-Last updated: 2027-01-01
+Last updated: 2027-01-02
 Contact: info@pithonix.ai
 Location: Hyderabad, Telangana, India
 Recognition: DPIIT-recognised startup (Startup India)
@@ -41,7 +41,7 @@ For businesses that need one specific operational problem fixed, not another sof
 
 ## OrderMitra (WhatsApp ordering for local shops)
 
-OrderMitra is the first Results as a Service product from Pithonix AI. Its pilot site is branded OrderMitra Local. It is for restaurants, bakeries, home bakers, cloud kitchens, clothing and footwear shops, beauty and perfume sellers, gift and craft makers, home services and other neighbourhood shops that want to sell on WhatsApp instead of paying commission to food delivery and aggregator apps such as Zomato and Swiggy. Shops update their prices once, share their menu link anywhere and take direct UPI and WhatsApp orders. The site states 0% aggregator commission.
+OrderMitra is the first Results as a Service product from Pithonix AI. Its pilot site is branded OrderMitra Local. It is for restaurants, bakeries, home bakers, cloud kitchens, clothing and footwear shops, beauty and perfume sellers, gift and craft makers, home services and other neighbourhood shops that want to sell on WhatsApp instead of paying commission to food delivery and aggregator apps such as Zomato and Swiggy. Shops update their prices once, share their menu link anywhere and take direct UPI and WhatsApp orders.
 
 - [OrderMitra](https://ordermitra.pithonix.ai/): Home page and how it works.
 - How it works for sellers:
@@ -53,7 +53,7 @@ OrderMitra is the first Results as a Service product from Pithonix AI. Its pilot
 - Community admins can link or take down listings in their community without becoming an order dispatcher.
 - Listed shops get a vendor portal, and the site can be installed as an app.
 - Areas in the Hyderabad pilot include Kondapur, Gachibowli, Madhapur, HITEC City, Kukatpally, Manikonda, Nallagandla, Jubilee Hills, Banjara Hills and Secunderabad.
-- Pricing: founding pilot, first month free; a proposed fee of ₹500 per year after the pilot proves value. No payment is collected on the sign-up form. The merchant declaration on the sign-up form also includes agreeing to OrderMitra's 5% platform fee. Check the live sign-up page for current terms.
+- Pricing: OrderMitra charges a 5% platform fee, which sellers agree to in the merchant declaration on the sign-up form. There is no delivery-app commission. In the founding pilot the first month is free, with a proposed fee of ₹500 per year after the pilot proves value. No payment is collected on the sign-up form. Check the live sign-up page for current terms.
 - [List my shop](https://ordermitra.pithonix.ai/apply): Sign-up form for sellers.
 - [Browse shops](https://ordermitra.pithonix.ai/directory): Approved local shops, filterable by area.
 - [How to sell on WhatsApp without paying delivery-app commission](https://www.pithonix.ai/blog/sell-on-whatsapp-without-delivery-app-commission.html): Plain-language help article and FAQ for sellers.

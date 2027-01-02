@@ -239,7 +239,7 @@ const BriefingSPA: React.FC = () => {
                 <div className="spa-fi" style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginTop: '2rem', alignItems: 'center' }}>
                     <a href="https://ordermitra.pithonix.ai/apply" target="_blank" rel="noreferrer" style={{ padding: '.9rem 1.6rem', borderRadius: '999px', background: '#25d366', color: '#0A1C14', fontWeight: 700, textDecoration: 'none', fontSize: '.9rem' }}>List my shop</a>
                     <a href="https://ordermitra.pithonix.ai/directory" target="_blank" rel="noreferrer" style={{ padding: '.9rem 1.6rem', borderRadius: '999px', border: '1px solid #25d366', color: '#25d366', fontWeight: 700, textDecoration: 'none', fontSize: '.9rem' }}>Browse shops</a>
-                    <span style={{ fontSize: '.8rem', color: 'var(--silver-d)' }}>Hyderabad founding pilot: first month free.</span>
+                    <span style={{ fontSize: '.8rem', color: 'var(--silver-d)' }}>Hyderabad founding pilot: first month free. 5% platform fee.</span>
                 </div>
                 <p className="spa-fi" style={{ fontSize: '.85rem', color: 'var(--silver-d)', marginTop: '1.5rem' }}>Have a different workflow that keeps breaking, like clinic booking replies or shift handovers? <a href="mailto:info@pithonix.ai" style={{ color: 'var(--cyan)' }}>Tell us where it breaks</a> and we will agree what success looks like before we start.</p>
             </section>
